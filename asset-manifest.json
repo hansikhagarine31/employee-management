@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/employee-management/static/js/main.a2324dbc.js",
+    "index.html": "/employee-management/index.html",
+    "main.a2324dbc.js.map": "/employee-management/static/js/main.a2324dbc.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.a2324dbc.js"
+  ]
+}
